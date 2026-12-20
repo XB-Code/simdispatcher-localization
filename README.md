@@ -70,6 +70,19 @@ Current examples:
 
 SIM Dispatcher selects names at runtime using uniform random distribution.
 
+## Sources and Attribution
+
+Some name pools are derived from third-party data. Anyone reusing these files must keep the attributions below.
+
+### Italian (`it-IT`)
+
+- `Lastname.it-IT.txt`: the 1000 most common surnames in Italy, from the ranking published by [Italianismo](https://www.italianismo.com.br/it/1000-sobrenomes-italianos-mais-comuns/).
+- `Firstname.Male.it-IT.txt`, `Firstname.Female.it-IT.txt`: selected and filtered from [pierdolabs/codice-fiscale-names](https://github.com/PierdoLabs/codice-fiscale-names), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). That dataset is built on:
+  - ISTAT, Contanomi: CC BY 4.0, © ISTAT
+  - Wikidata: CC0
+
+  Changes: only single names in Italian spelling were kept, ranked by frequency and checked by hand.
+
 ## Contribution
 
 Contributions are welcome.
