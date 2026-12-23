@@ -183,11 +183,9 @@ Cherif
 Chesnay
 Chevrette
 Chicoine
-Chnadonnet
 Chouinard
 Chrétien
 Cinq-Mars
-CinqMars
 Clavette
 Clément
 Cliche
@@ -196,7 +194,7 @@ Collin
 Compagnon
 Corbeil
 Côté
-Cotuand
+Coutand
 Coudert
 Couet
 Coulombe
@@ -691,4 +689,4 @@ Villeneuve
 Vincent
 Yahiaoui
 Zerouali
-Ziani 
+Ziani
