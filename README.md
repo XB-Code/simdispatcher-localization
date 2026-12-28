@@ -83,6 +83,14 @@ Some name pools are derived from third-party data. Anyone reusing these files mu
 
   Changes: only single names in Italian spelling were kept, ranked by frequency and checked by hand.
 
+### Norwegian Bokmål (`nb-NO`)
+
+- `Firstname.Female.nb-NO.txt` and `Firstname.Male.nb-NO.txt`: Statistics Norway (SSB), Statbank [table 10501](https://www.ssb.no/en/statbank/table/10501/), persons by given name, 2025.
+- `Lastname.nb-NO.txt`: Statistics Norway (SSB), Statbank [table 12891](https://www.ssb.no/en/statbank/table/12891/), surnames, 2025.
+
+Both datasets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([SSB licensing terms](https://www.ssb.no/diverse/lisens)).
+Changes: selected published names with at least 1,000 bearers in 2025; retained only single alphabetic names to comply with the repository format, preserved the published spelling, normalized Unicode to NFC, and removed counts. Name pools contain no linked personal records. Since SIM Dispatcher uses uniform random selection, the lists do not reproduce population frequencies.
+
 ## Contribution
 
 Contributions are welcome.
